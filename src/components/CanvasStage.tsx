@@ -272,7 +272,7 @@ export const CanvasStage = forwardRef<CanvasStageHandle, CanvasStageProps>(funct
   return (
     <section className="canvas-stage" aria-label="Simulation workspace">
       <div className="stage-heading">
-        <div className="scene-title"><h1>{sourceLabel}</h1><span>168 × 168 cells</span></div>
+        <div className="scene-title"><h2>{sourceLabel}</h2><span>168 × 168 cells</span></div>
         <span className={cn('simulation-state', ready && !paused && 'is-running')}><span />{sceneStatus === 'loading' || sceneStatus === 'booting' ? 'Loading' : sceneStatus === 'error' ? 'Unavailable' : paused ? 'Paused' : 'Running'}</span>
       </div>
       <div className="canvas-surface">

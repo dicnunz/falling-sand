@@ -13,7 +13,8 @@ h1,h2,p { margin:0; }
 ::selection { background:#b7472c; color:#fff; }
 .app-shell { max-width:1600px; margin:auto; padding:0 38px; }
 .app-header { height:94px; display:flex; align-items:center; justify-content:space-between; gap:24px; border-bottom:1px solid var(--pm-border); }
-.brand { color:var(--pm-text); text-decoration:none; font-family:Georgia,serif; font-size:36px; letter-spacing:-1.8px; line-height:1; }
+.brand { color:var(--pm-text); font-family:Georgia,serif; font-size:36px; letter-spacing:-1.8px; line-height:1; }
+.brand h1 { display:inline; font:inherit; }
 .brand-description { display:inline-block; margin-left:24px; font:11px var(--font-sans); letter-spacing:0; color:#73776f; }
 .file-actions { display:flex; gap:8px; }
 .button { display:inline-flex; min-height:37px; align-items:center; justify-content:center; gap:8px; padding:9px 12px; border:1px solid transparent; border-radius:3px; font-size:11px; font-weight:500; white-space:nowrap; }
@@ -34,7 +35,7 @@ h1,h2,p { margin:0; }
 .canvas-stage { min-width:0; padding:26px 38px 20px 0; }
 .stage-heading { display:flex; align-items:center; justify-content:space-between; gap:20px; margin-bottom:21px; }
 .scene-title { display:flex; gap:16px; align-items:baseline; min-width:0; }
-.scene-title h1 { font-size:16px; font-weight:500; letter-spacing:-.3px; overflow-wrap:anywhere; }
+.scene-title h2 { font-size:16px; font-weight:500; letter-spacing:-.3px; overflow-wrap:anywhere; }
 .scene-title > span { color:#777d73; font:9px var(--font-mono); white-space:nowrap; }
 .simulation-state { display:flex; align-items:center; gap:7px; color:#72796c; font:10px var(--font-mono); }
 .simulation-state > span { width:5px; height:5px; background:#8d9286; border-radius:50%; }
@@ -118,7 +119,7 @@ kbd { font:9px var(--font-mono); }
 .workspace { grid-template-columns:minmax(0,1fr) 288px; min-height:calc(100vh - 64px); }
 .canvas-stage { padding:20px 24px 20px 0; }
 .stage-heading { margin-bottom:16px; gap:16px; }
-.scene-title h1 { font-size:18px; }
+.scene-title h2 { font-size:18px; }
 .scene-title > span,.simulation-state { font-size:12px; }
 .canvas-surface { padding:12px; background:#d9d8cf; }
 .canvas-wrap { width:min(100%,max(350px,calc(100vh - 250px))); max-width:840px; }
